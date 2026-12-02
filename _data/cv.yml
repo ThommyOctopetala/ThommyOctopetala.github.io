@@ -72,7 +72,7 @@ cv:
         end_date: 2023-09
         highlights:
           - Population monitoring of *Caldesia parnassifolia*
-            - company: Laboratoire d'Écologie Alpine (LECA)
+      - company: Laboratoire d'Écologie Alpine (LECA)
         position: Intern
         location: Le Bourget-du-Lac, France
         start_date: 2023-01
@@ -94,4 +94,4 @@ cv:
       - label: French
         details: Native
       - label: English
-        details: À compléter (level)
+        details: Upper intermediate (B2)
