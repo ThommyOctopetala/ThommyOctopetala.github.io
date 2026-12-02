@@ -82,16 +82,10 @@ cv:
           - Protocol follow-up, inventory, sample organisation and conservation
           - "Supervisor: Sébastien Ibanez"
     Skills:
-      - label: Statistics and programming
-        details: R (RStudio, R Markdown, Shiny), LaTeX
-      - label: Root and leaf imaging
-        details: WinRHIZO, WinFOLIA, ImageJ
-      - label: GIS and field data
-        details: QGIS, QField
-      - label: Office and design
-        details: Excel, Canva, Inkscape
+      - "**Statistics and programming:** R (RStudio, R Markdown, Shiny), LaTeX"
+      - "**Root and leaf imaging:** WinRHIZO, WinFOLIA, ImageJ"
+      - "**GIS and field data:** QGIS, QField"
+      - "**Office and design:** Excel, Canva, Inkscape"
     Languages:
-      - label: French
-        details: Native
-      - label: English
-        details: Upper intermediate (B2)
+      - "**French:** Native"
+      - "**English:** Upper intermediate (B2)"
